@@ -1,0 +1,41 @@
+code_emp,nom_complet,service,total_jours_absence,frequence_demandes,taux_absenteisme_moyen,anciennete,Cluster
+101,Alami Mohammed,Informatique,37,6,2.88,6,1
+102,Benjelloun Fatima,Ressources Humaines,31,6,2.42,7,1
+103,Tazi Youssef,Finance,44,7,3.43,8,1
+104,Berrada Salma,Marketing,32,4,2.49,1,2
+105,Idrissi Karim,Logistique,70,7,5.46,2,2
+106,Chraibi Nadia,Informatique,16,5,1.25,3,0
+107,Mansouri Omar,Production,36,9,2.81,4,2
+108,Fassi Zineb,Finance,38,7,2.96,5,1
+109,Bennani Mehdi,Commercial,28,4,2.18,6,0
+110,El Amrani Khadija,Ressources Humaines,21,4,1.64,7,0
+111,Kabbaj Hamza,Logistique,3,1,0.23,8,0
+112,Ouazzani Imane,Marketing,43,9,3.35,1,2
+113,Sefrioui Tariq,Production,17,4,1.33,2,2
+114,Lahlou Sanaa,Commercial,56,11,4.36,3,2
+115,Ziani Rachid,Informatique,41,7,3.20,4,2
+116,Alaoui Mehdi,Informatique,17,3,1.33,5,0
+117,Bennani Sara,Ressources Humaines,24,3,1.87,6,0
+118,Chraibi Amine,Finance,29,7,2.26,7,1
+119,Tahiri Yassine,Marketing,36,8,2.81,8,1
+120,Mansouri Houda,Logistique,34,5,2.65,1,2
+121,El Fassi Hamza,Informatique,26,7,2.03,2,2
+122,Berrada Aymen,Production,8,2,0.62,3,0
+123,Idrissi Meryem,Finance,25,6,1.95,4,2
+124,Tazi Nabil,Commercial,65,10,5.07,5,1
+125,Ziani Kawtar,Ressources Humaines,23,5,1.79,6,0
+126,Kabbaj Reda,Logistique,56,8,4.36,7,1
+127,Sefrioui Asmae,Marketing,33,6,2.57,8,1
+128,Lahlou Othmane,Production,62,10,4.83,1,2
+129,Benjelloun Ghita,Commercial,21,4,1.64,2,2
+130,Ouazzani Youssef,Informatique,42,8,3.27,3,2
+131,Hassani Salma,Finance,38,7,2.96,4,2
+132,Amrani Bilal,Ressources Humaines,30,5,2.34,5,0
+133,Kadiri Doha,Marketing,25,3,1.95,6,0
+134,Guessous Anas,Logistique,27,6,2.10,7,1
+135,Sqalli Rim,Informatique,21,4,1.64,8,0
+136,Benchekroun Zakaria,Production,40,7,3.12,1,2
+137,Jrai Kenza,Commercial,23,3,1.79,2,2
+138,Chakir Taha,Finance,31,8,2.42,3,2
+139,Mernissi Hajar,Ressources Humaines,45,6,3.51,4,2
+140,Benkirane Soufiane,Informatique,44,8,3.43,5,1

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_6XcScO9rEfGB6rfmQEj1qw" name="Ref_Clusters_KMeans_final" dataPackage="_6XcSce9rEfGB6rfmQEj1qw" Server="Localhost 127.0.0.1" FilePath="C:/chamss_eddine/etude/BI/projet/employes_segmentes_kmeans_final.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_6XcSce9rEfGB6rfmQEj1qw" name="default" dataManager="_6XcScO9rEfGB6rfmQEj1qw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_6XcScu9rEfGB6rfmQEj1qw" id="_uzz3MO9rEfGB6rfmQEj1qw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6XcSc-9rEfGB6rfmQEj1qw" label="code_emp" length="3" talendType="id_Integer" key="true" nullable="false" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6XcSdO9rEfGB6rfmQEj1qw" label="nom_complet" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6XcSde9rEfGB6rfmQEj1qw" label="service" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6XcSdu9rEfGB6rfmQEj1qw" label="total_jours_absence" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6XcSd-9rEfGB6rfmQEj1qw" label="frequence_demandes" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6XcSeO9rEfGB6rfmQEj1qw" label="moyenne_jours_absence" length="4" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6XcSee9rEfGB6rfmQEj1qw" label="anciennete" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6XcSeu9rEfGB6rfmQEj1qw" label="Cluster" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6XcSe-9rEfGB6rfmQEj1qw" label="cluster_ordre" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6XcSfO9rEfGB6rfmQEj1qw" label="cluster_label" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

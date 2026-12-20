@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Visual Studio / SSAS
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.tmp
+ssas/*.db/
+ssas/*.db.xml
+
+# Talend / IDE
+.Java/
+.JETEmitters/
+.metadata/
+temp/
+*.log
+
+# Bases de données locales
+*.bak
+*.mdf
+*.ldf
+
+# OS
+.DS_Store
+Thumbs.db

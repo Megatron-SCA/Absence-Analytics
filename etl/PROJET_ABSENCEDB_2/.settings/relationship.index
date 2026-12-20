@@ -1,0 +1,178 @@
+[ {
+  "baseItem" : {
+    "id" : "_3HQdQO8tEfGB6rfmQEj1qw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Dim_Categorie",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Dim_Employe",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Dim_Temps",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Fait_Absence",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ - Demande_Absence",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ - Detail_Absence",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_FxK3MN97EfGZ2PObjw5Uvg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Employe_Cluster_KMeans",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Ref_Cluster",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ - Employee",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ - Ville",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_G5IFYN7ZEfGHqujdlg2GmQ",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ - Categorie",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_IkiWsN97EfGZ2PObjw5Uvg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "built-in",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_h9kxAPDeEfGNA6mTZ1XC8w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Dim_Employe",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Dim_Temps",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Fait_Presence_Theorique",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_wvND0N97EfGZ2PObjw5Uvg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Dim_Categorie",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ - Dim_Temps",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ - Demande_Absence",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_kWOrUN7TEfGHqujdlg2GmQ - Detail_Absence",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_yVt6oOssEfG90cCJJo13Jw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_QrX00N7UEfGHqujdlg2GmQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_vgBlEO_8EfGaT7Z23yR38w",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_vgBlEO_8EfGaT7Z23yR38w - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+} ]

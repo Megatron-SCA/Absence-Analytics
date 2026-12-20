@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmlns:relational="http://www.talend.org/cwm/resource/relational/2010">
+  <TalendMetadata:DatabaseConnection xmi:id="_BVjhYN7UEfGHqujdlg2GmQ" name="DB_AbsenceDB" id="_kWOrUN7TEfGHqujdlg2GmQ" label="DB_AbsenceDB" dataPackage="_Bl8t0N7UEfGHqujdlg2GmQ _Bl97_d7UEfGHqujdlg2GmQ _Bl98C97UEfGHqujdlg2GmQ _Bl98Gd7UEfGHqujdlg2GmQ _Bl98J97UEfGHqujdlg2GmQ _Bl98P97UEfGHqujdlg2GmQ _Bl98Td7UEfGHqujdlg2GmQ _Bl98W97UEfGHqujdlg2GmQ" compProperties="{&quot;@type&quot;:&quot;org.talend.components.jdbc.wizard.JDBCConnectionWizardProperties&quot;,&quot;name&quot;:{&quot;@type&quot;:&quot;org.talend.daikon.properties.property.StringProperty&quot;,&quot;possibleValues2&quot;:null,&quot;flags&quot;:null,&quot;storedValue&quot;:null,&quot;storedDefaultValue&quot;:null,&quot;children&quot;:{&quot;@type&quot;:&quot;java.util.ArrayList&quot;},&quot;taggedValues&quot;:{&quot;@type&quot;:&quot;java.util.HashMap&quot;,&quot;SUPPORT_CONTEXT&quot;:false,&quot;IS_DYNAMIC&quot;:false,&quot;REPOSITORY_VALUE&quot;:&quot;name&quot;},&quot;size&quot;:-1,&quot;occurMinTimes&quot;:1,&quot;occurMaxTimes&quot;:1,&quot;precision&quot;:0,&quot;pattern&quot;:null,&quot;nullable&quot;:false,&quot;possibleValues&quot;:null,&quot;currentType&quot;:&quot;java.lang.String&quot;,&quot;name&quot;:&quot;name&quot;,&quot;tags&quot;:null},&quot;repositoryLocation&quot;:&quot;_kWOrUN7TEfGHqujdlg2GmQ&quot;,&quot;connection&quot;:{&quot;jdbcUrl&quot;:{&quot;@type&quot;:&quot;org.talend.daikon.properties.property.StringProperty&quot;,&quot;possibleValues2&quot;:null,&quot;flags&quot;:null,&quot;storedValue&quot;:&quot;jdbc:sqlserver://127.0.0.1:7645;databaseName=AbsenceDB;encrypt=false;trustServerCertificate=true&quot;,&quot;storedDefaultValue&quot;:null,&quot;children&quot;:{&quot;@type&quot;:&quot;java.util.ArrayList&quot;},&quot;taggedValues&quot;:{&quot;@type&quot;:&quot;java.util.HashMap&quot;,&quot;SUPPORT_CONTEXT&quot;:true,&quot;IS_DYNAMIC&quot;:false,&quot;REPOSITORY_VALUE&quot;:&quot;jdbcUrl&quot;},&quot;size&quot;:-1,&quot;occurMinTimes&quot;:1,&quot;occurMaxTimes&quot;:1,&quot;precision&quot;:0,&quot;pattern&quot;:null,&quot;nullable&quot;:false,&quot;possibleValues&quot;:null,&quot;currentType&quot;:&quot;java.lang.String&quot;,&quot;name&quot;:&quot;jdbcUrl&quot;,&quot;tags&quot;:null},&quot;driverTable&quot;:{&quot;drivers&quot;:{&quot;flags&quot;:null,&quot;storedValue&quot;:{&quot;@type&quot;:&quot;java.util.ArrayList&quot;,&quot;@items&quot;:[&quot;\&quot;mvn:org.talend.libraries/mssql-jdbc-12.4.2.jre11/6.0.0-SNAPSHOT/jar\&quot;&quot;]},&quot;storedDefaultValue&quot;:null,&quot;children&quot;:{&quot;@type&quot;:&quot;java.util.ArrayList&quot;},&quot;taggedValues&quot;:{&quot;@type&quot;:&quot;java.util.HashMap&quot;,&quot;SUPPORT_CONTEXT&quot;:true,&quot;IS_DYNAMIC&quot;:false,&quot;REPOSITORY_VALUE&quot;:&quot;drivers&quot;},&quot;size&quot;:-1,&quot;occurMinTimes&quot;:0,&quot;occurMaxTimes&quot;:0,&quot;precision&quot;:0,&quot;pattern&quot;:null,&quot;nullable&quot;:false,&quot;possibleValues&quot;:null,&quot;currentType&quot;:&quot;java.util.List&lt;java.lang.String>&quot;,&quot;name&quot;:&quot;drivers&quot;,&quot;tags&quot;:null},&quot;name&quot;:&quot;driverTable&quot;,&quot;validationResult&quot;:null,&quot;tags&quot;:null},&quot;driverClass&quot;:{&quot;@type&quot;:&quot;org.talend.daikon.properties.property.StringProperty&quot;,&quot;possibleValues2&quot;:null,&quot;flags&quot;:null,&quot;storedValue&quot;:&quot;com.microsoft.sqlserver.jdbc.SQLServerDriver&quot;,&quot;storedDefaultValue&quot;:null,&quot;children&quot;:{&quot;@type&quot;:&quot;java.util.ArrayList&quot;},&quot;taggedValues&quot;:{&quot;@type&quot;:&quot;java.util.HashMap&quot;,&quot;SUPPORT_CONTEXT&quot;:true,&quot;IS_DYNAMIC&quot;:false,&quot;REPOSITORY_VALUE&quot;:&quot;driverClass&quot;},&quot;size&quot;:-1,&quot;occurMinTimes&quot;:1,&quot;occurMaxTimes&quot;:1,&quot;precision&quot;:0,&quot;pattern&quot;:null,&quot;nullable&quot;:false,&quot;possibleValues&quot;:null,&quot;currentType&quot;:&quot;java.lang.String&quot;,&quot;name&quot;:&quot;driverClass&quot;,&quot;tags&quot;:null},&quot;userPassword&quot;:{&quot;useAuth&quot;:{&quot;flags&quot;:null,&quot;storedValue&quot;:{&quot;@type&quot;:&quot;boolean&quot;,&quot;value&quot;:false},&quot;storedDefaultValue&quot;:null,&quot;children&quot;:{&quot;@type&quot;:&quot;java.util.ArrayList&quot;},&quot;taggedValues&quot;:{&quot;@type&quot;:&quot;java.util.HashMap&quot;,&quot;REPOSITORY_VALUE&quot;:&quot;useAuth&quot;},&quot;size&quot;:-1,&quot;occurMinTimes&quot;:0,&quot;occurMaxTimes&quot;:0,&quot;precision&quot;:0,&quot;pattern&quot;:null,&quot;nullable&quot;:false,&quot;possibleValues&quot;:null,&quot;currentType&quot;:&quot;java.lang.Boolean&quot;,&quot;name&quot;:&quot;useAuth&quot;,&quot;tags&quot;:null},&quot;userId&quot;:{&quot;@type&quot;:&quot;org.talend.daikon.properties.property.StringProperty&quot;,&quot;possibleValues2&quot;:null,&quot;flags&quot;:null,&quot;storedValue&quot;:&quot;sa&quot;,&quot;storedDefaultValue&quot;:null,&quot;children&quot;:{&quot;@type&quot;:&quot;java.util.ArrayList&quot;},&quot;taggedValues&quot;:{&quot;@type&quot;:&quot;java.util.HashMap&quot;,&quot;SUPPORT_CONTEXT&quot;:true,&quot;IS_DYNAMIC&quot;:false,&quot;REPOSITORY_VALUE&quot;:&quot;userId&quot;},&quot;size&quot;:-1,&quot;occurMinTimes&quot;:1,&quot;occurMaxTimes&quot;:1,&quot;precision&quot;:0,&quot;pattern&quot;:null,&quot;nullable&quot;:false,&quot;possibleValues&quot;:null,&quot;currentType&quot;:&quot;java.lang.String&quot;,&quot;name&quot;:&quot;userId&quot;,&quot;tags&quot;:null},&quot;password&quot;:{&quot;@type&quot;:&quot;org.talend.daikon.properties.property.StringProperty&quot;,&quot;possibleValues2&quot;:null,&quot;flags&quot;:{&quot;@type&quot;:&quot;java.util.RegularEnumSet&quot;,&quot;@items&quot;:[{&quot;@type&quot;:&quot;org.talend.daikon.properties.property.Property$Flags&quot;,&quot;name&quot;:&quot;ENCRYPT&quot;},{&quot;@type&quot;:&quot;org.talend.daikon.properties.property.Property$Flags&quot;,&quot;name&quot;:&quot;SUPPRESS_LOGGING&quot;}]},&quot;storedValue&quot;:&quot;enc:system.encryption.key.v1:ejHBZHobiFo/6wBR7tc+CDSOP5pO9YbpnpCnpx9ndkLL7gs5sWI=&quot;,&quot;storedDefaultValue&quot;:null,&quot;children&quot;:{&quot;@type&quot;:&quot;java.util.ArrayList&quot;},&quot;taggedValues&quot;:{&quot;@type&quot;:&quot;java.util.HashMap&quot;,&quot;SUPPORT_CONTEXT&quot;:true,&quot;IS_DYNAMIC&quot;:false,&quot;REPOSITORY_VALUE&quot;:&quot;password&quot;},&quot;size&quot;:-1,&quot;occurMinTimes&quot;:1,&quot;occurMaxTimes&quot;:1,&quot;precision&quot;:0,&quot;pattern&quot;:null,&quot;nullable&quot;:false,&quot;possibleValues&quot;:null,&quot;currentType&quot;:&quot;java.lang.String&quot;,&quot;name&quot;:&quot;password&quot;,&quot;tags&quot;:null},&quot;needSwitch&quot;:false,&quot;name&quot;:&quot;userPassword&quot;,&quot;validationResult&quot;:null,&quot;tags&quot;:null},&quot;useInWizard&quot;:true,&quot;name&quot;:&quot;connection&quot;,&quot;validationResult&quot;:null,&quot;tags&quot;:null},&quot;mappingFile&quot;:{&quot;@type&quot;:&quot;org.talend.daikon.properties.property.StringProperty&quot;,&quot;possibleValues2&quot;:null,&quot;flags&quot;:null,&quot;storedValue&quot;:&quot;mysql_id&quot;,&quot;storedDefaultValue&quot;:null,&quot;children&quot;:{&quot;@type&quot;:&quot;java.util.ArrayList&quot;},&quot;taggedValues&quot;:{&quot;@type&quot;:&quot;java.util.HashMap&quot;,&quot;SUPPORT_CONTEXT&quot;:false,&quot;IS_DYNAMIC&quot;:false,&quot;REPOSITORY_VALUE&quot;:&quot;mappingFile&quot;},&quot;size&quot;:-1,&quot;occurMinTimes&quot;:0,&quot;occurMaxTimes&quot;:0,&quot;precision&quot;:0,&quot;pattern&quot;:null,&quot;nullable&quot;:false,&quot;possibleValues&quot;:null,&quot;currentType&quot;:&quot;java.lang.String&quot;,&quot;name&quot;:&quot;mappingFile&quot;,&quot;tags&quot;:null},&quot;org.talend.daikon.properties.PropertiesImpl.name&quot;:&quot;connection&quot;,&quot;validationResult&quot;:{&quot;status&quot;:{&quot;name&quot;:&quot;OK&quot;},&quot;message&quot;:&quot;Connection successful&quot;,&quot;number&quot;:0},&quot;tags&quot;:null}" DatabaseType="JDBC" DriverJarPath="mvn:org.talend.libraries/mssql-jdbc-12.4.2.jre11/6.0.0-SNAPSHOT/jar" DriverClass="com.microsoft.sqlserver.jdbc.SQLServerDriver" URL="jdbc:sqlserver://127.0.0.1:7645;databaseName=AbsenceDB;encrypt=false;trustServerCertificate=true" Port="" Username="sa" Password="enc:system.encryption.key.v1:gXAy521g6Vm6xtSgwJZrri2umha021csAHY5q2mMVZ4dvULvY8Y=" ServerName="" SID="" SqlSynthax="" StringQuote="" NullChar="" DbmsId="mysql_id" ProductId="JDBC" StandardSQL="true" SQLMode="false">
+    <taggedValue xmi:id="_BVlWkN7UEfGHqujdlg2GmQ" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_BYWWsN7UEfGHqujdlg2GmQ" tag="Status" value=""/>
+    <taggedValue xmi:id="_BYWWsd7UEfGHqujdlg2GmQ" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_BYWWst7UEfGHqujdlg2GmQ" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_BYWWs97UEfGHqujdlg2GmQ" tag="Description" value=""/>
+    <taggedValue xmi:id="_BYWWtN7UEfGHqujdlg2GmQ" tag="Author" value=""/>
+    <taggedValue xmi:id="_BYWWtd7UEfGHqujdlg2GmQ" tag="otherParameter"/>
+    <taggedValue xmi:id="_Bc_mIN7UEfGHqujdlg2GmQ" tag="DB ProductName" value="Microsoft SQL Server"/>
+    <taggedValue xmi:id="_Bc_mId7UEfGHqujdlg2GmQ" tag="DB ProductVersion" value="17.00.1000"/>
+    <taggedValue xmi:id="_Bc_mIt7UEfGHqujdlg2GmQ" tag="DB IdentifierQuoteString" value="&quot;"/>
+    <parameters xmi:id="_BVlWkd7UEfGHqujdlg2GmQ" key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value=""/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_Bl8t0N7UEfGHqujdlg2GmQ" name="AbsenceDB" dataManager="_BVjhYN7UEfGHqujdlg2GmQ">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl978N7UEfGHqujdlg2GmQ" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl978d7UEfGHqujdlg2GmQ" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl978t7UEfGHqujdlg2GmQ" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl97897UEfGHqujdlg2GmQ" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl979N7UEfGHqujdlg2GmQ" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl979d7UEfGHqujdlg2GmQ" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl979t7UEfGHqujdlg2GmQ" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl97997UEfGHqujdlg2GmQ" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl97-N7UEfGHqujdlg2GmQ" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl97-d7UEfGHqujdlg2GmQ" name="dbo">
+      <ownedElement xsi:type="relational:TdTable" xmi:id="_qqMuUN7UEfGHqujdlg2GmQ" name="Categorie" id="_qqMHQN7UEfGHqujdlg2GmQ" label="Categorie" tableType="TABLE">
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqMuUd7UEfGHqujdlg2GmQ" name="id_categorie" label="id_categorie" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
+          <taggedValue xmi:id="_qqMuUt7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqMuU97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqMuVN7UEfGHqujdlg2GmQ" name="INT" numericPrecisionRadix="10" javaDataType="4"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqMuVd7UEfGHqujdlg2GmQ" name="nom_cat" label="nom_cat" length="100" sourceType="VARCHAR" talendType="id_String" nullable="false">
+          <taggedValue xmi:id="_qqMuVt7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqMuV97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqMuWN7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqMuWd7UEfGHqujdlg2GmQ" name="description" label="description" length="2147483647" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_qqMuWt7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqMuW97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqMuXN7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+      </ownedElement>
+      <ownedElement xsi:type="relational:TdTable" xmi:id="_qqaJsN7UEfGHqujdlg2GmQ" name="Ville" id="_qqZioN7UEfGHqujdlg2GmQ" label="Ville" tableType="TABLE">
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqaJsd7UEfGHqujdlg2GmQ" name="id_ville" label="id_ville" length="50" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
+          <taggedValue xmi:id="_qqaJst7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqaJs97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqaJtN7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqaJtd7UEfGHqujdlg2GmQ" name="nom" label="nom" length="100" sourceType="VARCHAR" talendType="id_String" nullable="false">
+          <taggedValue xmi:id="_qqaJtt7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqaJt97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqaJuN7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqaJud7UEfGHqujdlg2GmQ" name="region" label="region" length="100" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_qqaJut7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqaJu97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqaJvN7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqaJvd7UEfGHqujdlg2GmQ" name="pays" label="pays" length="100" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_qqaJvt7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqaJv97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqaJwN7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+      </ownedElement>
+      <ownedElement xsi:type="relational:TdTable" xmi:id="_qqnlEN7UEfGHqujdlg2GmQ" name="Employee" id="_qqmW8N7UEfGHqujdlg2GmQ" label="Employee" tableType="TABLE">
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqnlEd7UEfGHqujdlg2GmQ" name="code_emp" label="code_emp" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
+          <taggedValue xmi:id="_qqnlEt7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqnlE97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqnlFN7UEfGHqujdlg2GmQ" name="INT" numericPrecisionRadix="10" javaDataType="4"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqnlFd7UEfGHqujdlg2GmQ" name="nom" label="nom" length="100" sourceType="VARCHAR" talendType="id_String" nullable="false">
+          <taggedValue xmi:id="_qqnlFt7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqnlF97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqnlGN7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqnlGd7UEfGHqujdlg2GmQ" name="prenom" label="prenom" length="100" sourceType="VARCHAR" talendType="id_String" nullable="false">
+          <taggedValue xmi:id="_qqnlGt7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqnlG97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqnlHN7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqnlHd7UEfGHqujdlg2GmQ" name="service" label="service" length="100" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_qqnlHt7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqnlH97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqnlIN7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qqnlId7UEfGHqujdlg2GmQ" name="id_ville" label="id_ville" length="50" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_qqnlIt7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qqnlI97UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qqnlJN7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+      </ownedElement>
+      <ownedElement xsi:type="relational:TdTable" xmi:id="_qq5R4N7UEfGHqujdlg2GmQ" name="Detail_Absence" id="_qq4q0N7UEfGHqujdlg2GmQ" label="Detail_Absence" tableType="TABLE">
+        <feature xsi:type="relational:TdColumn" xmi:id="_qq5R4d7UEfGHqujdlg2GmQ" name="num_Demande" label="num_Demande" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
+          <taggedValue xmi:id="_qq5R4t7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qq5R497UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qq5R5N7UEfGHqujdlg2GmQ" name="INT" numericPrecisionRadix="10" javaDataType="4"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qq5R5d7UEfGHqujdlg2GmQ" name="code_employee" label="code_employee" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
+          <taggedValue xmi:id="_qq5R5t7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qq5R597UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qq5R6N7UEfGHqujdlg2GmQ" name="INT" numericPrecisionRadix="10" javaDataType="4"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qq5R6d7UEfGHqujdlg2GmQ" name="nb_jour" label="nb_jour" length="10" sourceType="INT" talendType="id_Integer" nullable="false">
+          <taggedValue xmi:id="_qq5R6t7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qq5R697UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qq5R7N7UEfGHqujdlg2GmQ" name="INT" numericPrecisionRadix="10" javaDataType="4"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qq5R7d7UEfGHqujdlg2GmQ" name="taux_absenteisme" label="taux_absenteisme" length="53" sourceType="FLOAT" talendType="id_Float" nullable="false">
+          <taggedValue xmi:id="_qq5R7t7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qq5R797UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qq5R8N7UEfGHqujdlg2GmQ" name="FLOAT" numericPrecisionRadix="2" javaDataType="8"/>
+        </feature>
+      </ownedElement>
+      <ownedElement xsi:type="relational:TdTable" xmi:id="_qrMM0N7UEfGHqujdlg2GmQ" name="Demande_Absence" id="_qrLlwN7UEfGHqujdlg2GmQ" label="Demande_Absence" tableType="TABLE">
+        <feature xsi:type="relational:TdColumn" xmi:id="_qrMM0d7UEfGHqujdlg2GmQ" name="num_dem" label="num_dem" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
+          <taggedValue xmi:id="_qrMM0t7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qrMM097UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qrMM1N7UEfGHqujdlg2GmQ" name="INT" numericPrecisionRadix="10" javaDataType="4"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qrMM1d7UEfGHqujdlg2GmQ" name="date_demande" label="date_demande" length="10" sourceType="DATE" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+          <taggedValue xmi:id="_qrMM1t7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qrMM197UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qrMM2N7UEfGHqujdlg2GmQ" name="DATE" javaDataType="91"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qrMM2d7UEfGHqujdlg2GmQ" name="date_debut" label="date_debut" length="10" sourceType="DATE" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+          <taggedValue xmi:id="_qrMM2t7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qrMM297UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qrMM3N7UEfGHqujdlg2GmQ" name="DATE" javaDataType="91"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qrMM3d7UEfGHqujdlg2GmQ" name="date_fin" label="date_fin" length="10" sourceType="DATE" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+          <taggedValue xmi:id="_qrMM3t7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qrMM397UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qrMM4N7UEfGHqujdlg2GmQ" name="DATE" javaDataType="91"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qrMM4d7UEfGHqujdlg2GmQ" name="status" label="status" length="50" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_qrMM4t7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qrMM497UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qrMM5N7UEfGHqujdlg2GmQ" name="VARCHAR" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_qrMM5d7UEfGHqujdlg2GmQ" name="id_categorie" label="id_categorie" length="10" sourceType="INT" talendType="id_Integer">
+          <taggedValue xmi:id="_qrMM5t7UEfGHqujdlg2GmQ" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_qrMM597UEfGHqujdlg2GmQ" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_qrMM6N7UEfGHqujdlg2GmQ" name="INT" numericPrecisionRadix="10" javaDataType="4" nullable="columnNullable"/>
+        </feature>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl97-t7UEfGHqujdlg2GmQ" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl97-97UEfGHqujdlg2GmQ" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl97_N7UEfGHqujdlg2GmQ" name="sys"/>
+  </orgomg.cwm.resource.relational:Catalog>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_Bl97_d7UEfGHqujdlg2GmQ" name="AbsenceDWH" dataManager="_BVjhYN7UEfGHqujdlg2GmQ">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl97_t7UEfGHqujdlg2GmQ" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl97_97UEfGHqujdlg2GmQ" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98AN7UEfGHqujdlg2GmQ" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Ad7UEfGHqujdlg2GmQ" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98At7UEfGHqujdlg2GmQ" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98A97UEfGHqujdlg2GmQ" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98BN7UEfGHqujdlg2GmQ" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Bd7UEfGHqujdlg2GmQ" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Bt7UEfGHqujdlg2GmQ" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98B97UEfGHqujdlg2GmQ" name="dbo"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98CN7UEfGHqujdlg2GmQ" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Cd7UEfGHqujdlg2GmQ" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Ct7UEfGHqujdlg2GmQ" name="sys"/>
+  </orgomg.cwm.resource.relational:Catalog>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_Bl98C97UEfGHqujdlg2GmQ" name="master" dataManager="_BVjhYN7UEfGHqujdlg2GmQ">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98DN7UEfGHqujdlg2GmQ" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Dd7UEfGHqujdlg2GmQ" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Dt7UEfGHqujdlg2GmQ" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98D97UEfGHqujdlg2GmQ" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98EN7UEfGHqujdlg2GmQ" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Ed7UEfGHqujdlg2GmQ" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Et7UEfGHqujdlg2GmQ" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98E97UEfGHqujdlg2GmQ" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98FN7UEfGHqujdlg2GmQ" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Fd7UEfGHqujdlg2GmQ" name="dbo"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Ft7UEfGHqujdlg2GmQ" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98F97UEfGHqujdlg2GmQ" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98GN7UEfGHqujdlg2GmQ" name="sys"/>
+  </orgomg.cwm.resource.relational:Catalog>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_Bl98Gd7UEfGHqujdlg2GmQ" name="model" dataManager="_BVjhYN7UEfGHqujdlg2GmQ">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Gt7UEfGHqujdlg2GmQ" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98G97UEfGHqujdlg2GmQ" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98HN7UEfGHqujdlg2GmQ" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Hd7UEfGHqujdlg2GmQ" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Ht7UEfGHqujdlg2GmQ" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98H97UEfGHqujdlg2GmQ" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98IN7UEfGHqujdlg2GmQ" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Id7UEfGHqujdlg2GmQ" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98It7UEfGHqujdlg2GmQ" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98I97UEfGHqujdlg2GmQ" name="dbo"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98JN7UEfGHqujdlg2GmQ" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Jd7UEfGHqujdlg2GmQ" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Jt7UEfGHqujdlg2GmQ" name="sys"/>
+  </orgomg.cwm.resource.relational:Catalog>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_Bl98J97UEfGHqujdlg2GmQ" name="msdb" dataManager="_BVjhYN7UEfGHqujdlg2GmQ">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98KN7UEfGHqujdlg2GmQ" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Kd7UEfGHqujdlg2GmQ" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Kt7UEfGHqujdlg2GmQ" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98K97UEfGHqujdlg2GmQ" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98LN7UEfGHqujdlg2GmQ" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Ld7UEfGHqujdlg2GmQ" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Lt7UEfGHqujdlg2GmQ" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98L97UEfGHqujdlg2GmQ" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98MN7UEfGHqujdlg2GmQ" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Md7UEfGHqujdlg2GmQ" name="dbo"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Mt7UEfGHqujdlg2GmQ" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98M97UEfGHqujdlg2GmQ" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98NN7UEfGHqujdlg2GmQ" name="sys"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Nd7UEfGHqujdlg2GmQ" name="DatabaseMailUserRole"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Nt7UEfGHqujdlg2GmQ" name="db_ssisadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98N97UEfGHqujdlg2GmQ" name="db_ssisltduser"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98ON7UEfGHqujdlg2GmQ" name="db_ssisoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Od7UEfGHqujdlg2GmQ" name="managed_backup"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Ot7UEfGHqujdlg2GmQ" name="smart_admin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98O97UEfGHqujdlg2GmQ" name="SQLAgentOperatorRole"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98PN7UEfGHqujdlg2GmQ" name="SQLAgentReaderRole"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Pd7UEfGHqujdlg2GmQ" name="SQLAgentUserRole"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Pt7UEfGHqujdlg2GmQ" name="TargetServersRole"/>
+  </orgomg.cwm.resource.relational:Catalog>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_Bl98P97UEfGHqujdlg2GmQ" name="TechCommerce_DB" dataManager="_BVjhYN7UEfGHqujdlg2GmQ">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98QN7UEfGHqujdlg2GmQ" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Qd7UEfGHqujdlg2GmQ" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Qt7UEfGHqujdlg2GmQ" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Q97UEfGHqujdlg2GmQ" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98RN7UEfGHqujdlg2GmQ" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Rd7UEfGHqujdlg2GmQ" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Rt7UEfGHqujdlg2GmQ" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98R97UEfGHqujdlg2GmQ" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98SN7UEfGHqujdlg2GmQ" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Sd7UEfGHqujdlg2GmQ" name="dbo"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98St7UEfGHqujdlg2GmQ" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98S97UEfGHqujdlg2GmQ" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98TN7UEfGHqujdlg2GmQ" name="sys"/>
+  </orgomg.cwm.resource.relational:Catalog>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_Bl98Td7UEfGHqujdlg2GmQ" name="TechCommerceDW" dataManager="_BVjhYN7UEfGHqujdlg2GmQ">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Tt7UEfGHqujdlg2GmQ" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98T97UEfGHqujdlg2GmQ" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98UN7UEfGHqujdlg2GmQ" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Ud7UEfGHqujdlg2GmQ" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Ut7UEfGHqujdlg2GmQ" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98U97UEfGHqujdlg2GmQ" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98VN7UEfGHqujdlg2GmQ" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Vd7UEfGHqujdlg2GmQ" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Vt7UEfGHqujdlg2GmQ" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98V97UEfGHqujdlg2GmQ" name="dbo"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98WN7UEfGHqujdlg2GmQ" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Wd7UEfGHqujdlg2GmQ" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Wt7UEfGHqujdlg2GmQ" name="sys"/>
+  </orgomg.cwm.resource.relational:Catalog>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_Bl98W97UEfGHqujdlg2GmQ" name="tempdb" dataManager="_BVjhYN7UEfGHqujdlg2GmQ">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98XN7UEfGHqujdlg2GmQ" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Xd7UEfGHqujdlg2GmQ" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Xt7UEfGHqujdlg2GmQ" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98X97UEfGHqujdlg2GmQ" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98YN7UEfGHqujdlg2GmQ" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Yd7UEfGHqujdlg2GmQ" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Yt7UEfGHqujdlg2GmQ" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Y97UEfGHqujdlg2GmQ" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98ZN7UEfGHqujdlg2GmQ" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Zd7UEfGHqujdlg2GmQ" name="dbo"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Zt7UEfGHqujdlg2GmQ" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98Z97UEfGHqujdlg2GmQ" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_Bl98aN7UEfGHqujdlg2GmQ" name="sys"/>
+  </orgomg.cwm.resource.relational:Catalog>
+</xmi:XMI>

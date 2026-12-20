@@ -1,0 +1,401 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="42c72e1d-5a70-44e7-a45a-880c30fe3b80" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Employe</ID>
+  <Name>Dim Employe</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2554" scrolltop="-6863" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8149" y="10081" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Employe" left="-33" top="-6456" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="5609" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000e9150000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Employe" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2554</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-6863</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-33</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-6456</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="118">
+            <Shape Id="Id Emp Sk" Expanded="true">
+              <Attributes>
+                <Attribute Id="Id Emp Sk" />
+                <Attribute Id="Anciennete" />
+                <Attribute Id="Cluster" />
+                <Attribute Id="Code Emp" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="Cluster Label" Expanded="true">
+              <Attributes>
+                <Attribute Id="Cluster Label" />
+                <Attribute Id="Cluster Ordre" />
+              </Attributes>
+              <Position x="172" y="20" />
+            </Shape>
+            <Shape Id="Pays" Expanded="false">
+              <Attributes>
+                <Attribute Id="Pays" />
+              </Attributes>
+              <Position x="172" y="68" />
+            </Shape>
+            <Shape Id="Region" Expanded="false">
+              <Attributes>
+                <Attribute Id="Region" />
+              </Attributes>
+              <Position x="172" y="116" />
+            </Shape>
+            <Shape Id="Nom Ville" Expanded="false">
+              <Attributes>
+                <Attribute Id="Nom Ville" />
+              </Attributes>
+              <Position x="172" y="164" />
+            </Shape>
+            <Shape Id="Service" Expanded="false">
+              <Attributes>
+                <Attribute Id="Service" />
+              </Attributes>
+              <Position x="172" y="212" />
+            </Shape>
+            <Shape Id="Nom Complet" Expanded="false">
+              <Attributes>
+                <Attribute Id="Nom Complet" />
+              </Attributes>
+              <Position x="172" y="260" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="cba1ef07-569d-4ada-9955-1c7a082e99ce">
+    <DataSourceViewID>Absence DWH</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="5b04d462-14d4-48cd-b699-bd7f550f9153">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="7d66c3d4-6299-4027-abe6-7cf2ff50157f">
+      <ID>Id Emp Sk</ID>
+      <Name>Id Emp Sk</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="5320ff28-642c-4400-8360-e3ad7971ae38">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1228dad0-4b07-4dd3-84f7-b5ae431917a1">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>id_emp_sk</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="162d2b31-098a-44c0-aa3d-922aa406061a">
+          <AttributeID>Code Emp</AttributeID>
+          <Name>Code Emp</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e55a2e3b-e5b9-42db-9ff9-5226a623d349">
+          <AttributeID>Nom Complet</AttributeID>
+          <Name>Nom Complet</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="06fcf47a-e683-4f65-918e-b43df4ebe03d">
+          <AttributeID>Service</AttributeID>
+          <Name>Service</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f43086de-fb7d-4405-b2d5-a14817d7eed1">
+          <AttributeID>Nom Ville</AttributeID>
+          <Name>Nom Ville</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="3427bace-90e8-454a-beb6-13c7820d9736">
+          <AttributeID>Region</AttributeID>
+          <Name>Region</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9ea39d19-dd9b-4763-bb52-7825f8c8aeb7">
+          <AttributeID>Pays</AttributeID>
+          <Name>Pays</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a996c3ea-839c-49ce-a70e-6e2500d07e8c">
+          <AttributeID>Cluster</AttributeID>
+          <Name>Cluster</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="31917f11-b1b3-4214-95aa-2573c78aeb34">
+          <AttributeID>Anciennete</AttributeID>
+          <Name>Anciennete</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c939fb78-ec08-4425-8fcc-cd8c028e8ce6">
+          <AttributeID>Cluster Label</AttributeID>
+          <Name>Cluster Label</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="8e0cc76e-5292-42ed-916e-0b25b0e23003">
+      <ID>Code Emp</ID>
+      <Name>Code Emp</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="40bf003e-7424-4453-889e-a58fb36dffa0">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c88b32e3-25ac-4370-a97a-3f181e70838d">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>code_emp</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="514df0f5-f71d-4ed7-8d0f-98dd8dde2b60">
+      <ID>Nom Complet</ID>
+      <Name>Nom Complet</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="612a9029-d340-456d-8cec-b982a8726cb8">
+          <DataType>WChar</DataType>
+          <DataSize>200</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8ea72af4-f26a-44ac-97d7-2efa25c73acf">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>nom_complet</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="bc99a223-14d9-47d8-9c92-59cd13a259e8">
+      <ID>Service</ID>
+      <Name>Service</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a5bb25cc-875e-47f0-8332-b62f99f969ab">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4938109d-1c8b-4860-805d-3421e16bcd2d">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>service</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="02165171-581a-44c7-875b-8a1b94b5ccdd">
+      <ID>Nom Ville</ID>
+      <Name>Nom Ville</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="678852f6-ae4a-439a-b524-f6297cbe23b2">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="396d5d84-8596-458a-880d-04b15245003a">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>nom_ville</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="7bc4fdf5-e24b-4c38-ade2-7d015f310325">
+      <ID>Region</ID>
+      <Name>Region</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="8a6ec339-68a9-429f-85e9-a465ecf6582a">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0656a656-b138-4498-8e5b-e57fce5a5942">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>region</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ff211530-4713-40a3-83ef-60ff2ea7a1c4">
+      <ID>Pays</ID>
+      <Name>Pays</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3e3ab44e-f096-48d0-96df-a0410a9eaa77">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d22e519f-6e6a-421d-a245-0ef855dc027a">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>pays</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c8333c0e-15da-4512-a74f-524a1633ff7b">
+      <ID>Cluster</ID>
+      <Name>Cluster</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="95c1da56-773c-4876-bdd9-1b1ca7648702">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="28721e62-7817-4bab-bd7d-a2158967888d">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>Cluster</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b7f8ace7-072f-4825-a4f6-38a7b34ae42e">
+      <ID>Anciennete</ID>
+      <Name>Anciennete</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="56873225-c67f-4def-9e4c-a2db97c4c7b9">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d712b878-f36c-4455-a237-91b0b0c640c8">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>anciennete</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="7589aa74-39c8-4b27-9962-6f0248296da3">
+      <ID>Cluster Label</ID>
+      <Name>Cluster Label</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1040fb1b-b90d-4491-97ba-82f761734359">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ab1228f6-8553-476a-a593-f5380aa8276a">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>cluster_label</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="b1e67989-bdc5-4863-94c5-daaa82481aa5">
+          <AttributeID>Cluster Ordre</AttributeID>
+          <Name>Cluster Ordre</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>AttributeKey</OrderBy>
+      <OrderByAttributeID>Cluster Ordre</OrderByAttributeID>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a63e986b-62f8-43d2-a18a-4107069c198e">
+      <ID>Cluster Ordre</ID>
+      <Name>Cluster Ordre</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="63bc1b7b-5726-4ef5-966a-addea890a598">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6e8ce998-1cab-4062-9f27-cd1ee86841dc">
+            <TableID>dbo_Dim_Employe</TableID>
+            <ColumnID>cluster_ordre</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="abae4a01-6076-489e-90ec-a063f432dede">
+      <ID>Hierarchy</ID>
+      <Name>Hierarchie_Geo</Name>
+      <Levels>
+        <Level dwd:design-time-name="22e222c3-38b4-45e6-9c0c-0eb7e19f28e2">
+          <ID>Pays</ID>
+          <Name>Pays</Name>
+          <SourceAttributeID>Pays</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="722bccfc-b0d0-4b86-ad68-c8f78269c847">
+          <ID>Region</ID>
+          <Name>Region</Name>
+          <SourceAttributeID>Region</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="fd0a9c4b-72d5-4da4-ad3c-9f5dd9c8d209">
+          <ID>Nom Ville</ID>
+          <Name>Nom Ville</Name>
+          <SourceAttributeID>Nom Ville</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="2b1bba1f-c562-4142-bde4-68e124ff5773">
+          <ID>Nom Complet</ID>
+          <Name>Nom Complet</Name>
+          <SourceAttributeID>Nom Complet</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+    <Hierarchy dwd:design-time-name="49ea3bb3-ac35-4feb-a985-dfffbe28379c">
+      <ID>Hierarchy 1</ID>
+      <Name>Hierarchie_Organisation</Name>
+      <Levels>
+        <Level dwd:design-time-name="31fc39ab-9cd3-42b5-8f93-604385a97a4b">
+          <ID>Service</ID>
+          <Name>Service</Name>
+          <SourceAttributeID>Service</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="9cee57e6-7116-47cc-b321-d3a4d2789f80">
+          <ID>Nom Complet</ID>
+          <Name>Nom Complet</Name>
+          <SourceAttributeID>Nom Complet</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

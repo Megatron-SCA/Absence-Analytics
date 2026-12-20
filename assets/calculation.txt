@@ -1,0 +1,264 @@
+/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE;  
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Taux Absenteisme Reel]
+ AS IIF(
+      [Dim Temps].[Mois].CurrentMember IS [Dim Temps].[Mois].[All],
+      IIF([Measures].[Nb Jours Theoriques] = 0, NULL, [Measures].[Nb Jours Absence] / [Measures].[Nb Jours Theoriques]),
+      IIF(
+        Max([Dim Temps].[Mois].[Mois].Members, [Measures].[Nb Jours Theoriques]) = 0,
+        NULL,
+        CoalesceEmpty([Measures].[Nb Jours Absence], 0)
+        / Max([Dim Temps].[Mois].[Mois].Members, [Measures].[Nb Jours Theoriques])
+      )
+    ),
+ FORMAT_STRING = "0.00%",
+ VISIBLE = 1;  
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Cout Moyen Par Demande]
+ AS IIF([Measures].[Nb Demandes] = 0, NULL,
+        [Measures].[Cout Absence Estime] / [Measures].[Nb Demandes]),
+ FORMAT_STRING = "#,##0 ""DH""", VISIBLE = 1;   
+CREATE MEMBER CURRENTCUBE.[Measures].[Nb Employes]
+ AS COUNT(EXISTING [Dim Employe].[Code Emp].[Code Emp].MEMBERS), 
+ FORMAT_STRING = "#,##0", VISIBLE = 1, DISPLAY_FOLDER = 'Indicateurs Principaux';  
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Moyenne Jours Par Absence]
+ AS IIF([Measures].[Nb Demandes] = 0, NULL,
+        [Measures].[Nb Jours Absence] / [Measures].[Nb Demandes]),
+ FORMAT_STRING = "0.00 ""j""", VISIBLE = 1;  
+ 
+/* Ecart = jours théoriques - jours d'absence (= jours réellement travaillés) */
+CREATE MEMBER CURRENTCUBE.[Measures].[Ecart Jours Theoriques Reels]
+ AS [Measures].[Nb Jours Theoriques] - [Measures].[Nb Jours Absence],
+ FORMAT_STRING = "≈ #,##0 ""Jours""", VISIBLE = 1;  
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Part Cout Absence %]
+ AS IIF(([Measures].[Cout Absence Estime], Root([Dim Employe])) = 0, NULL,
+        [Measures].[Cout Absence Estime] /
+        ([Measures].[Cout Absence Estime], Root([Dim Employe]))),
+ FORMAT_STRING = "0.0%", VISIBLE = 1;  
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Part Cout Service %]
+ AS IIF(
+      ([Measures].[Cout Absence Estime], [Dim Employe].[Service].[All]) = 0,
+      NULL,
+      [Measures].[Cout Absence Estime] / ([Measures].[Cout Absence Estime], [Dim Employe].[Service].[All])
+    ), 
+FORMAT_STRING = "0.0%", 
+VISIBLE = 1;  
+ 
+/* ---------- B. Nouvelles mesures utiles à Power BI ------------------- */
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Part Jours Absence %]
+ AS IIF(([Measures].[Nb Jours Absence], Root([Dim Employe])) = 0, NULL,
+        [Measures].[Nb Jours Absence] /
+        ([Measures].[Nb Jours Absence], Root([Dim Employe]))),
+ FORMAT_STRING = "0.0%", VISIBLE = 1;  
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Part Employes %]
+ AS IIF(([Measures].[Nb Employes], Root([Dim Employe])) = 0, NULL,
+        [Measures].[Nb Employes] /
+        ([Measures].[Nb Employes], Root([Dim Employe]))),
+ FORMAT_STRING = "0.0%", VISIBLE = 1;  
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Cout Par Jour]
+ AS IIF([Measures].[Nb Jours Absence] = 0, NULL,
+        [Measures].[Cout Absence Estime] / [Measures].[Nb Jours Absence]),
+ FORMAT_STRING = "#,##0", VISIBLE = 1;  
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Jours Absence Par Employe]
+ AS IIF([Measures].[Nb Employes] = 0, NULL,
+        [Measures].[Nb Jours Absence] / [Measures].[Nb Employes]),
+ FORMAT_STRING = "0.0", VISIBLE = 1;  
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Cout Par Employe]
+ AS IIF([Measures].[Nb Employes] = 0, NULL,
+        [Measures].[Cout Absence Estime] / [Measures].[Nb Employes]),
+ FORMAT_STRING = "#,##0", VISIBLE = 1;  
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Anciennete Valeur]
+ AS AVG(EXISTING [Dim Employe].[Anciennete].[Anciennete].MEMBERS,
+        CDbl([Dim Employe].[Anciennete].CurrentMember.Name)),
+ FORMAT_STRING = "0", VISIBLE = 1, DISPLAY_FOLDER = 'Indicateurs Principaux';  
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Taux Absenteisme Audit]
+ AS IIF(
+      IsEmpty([Measures].[Cout Absence Estime]),
+      NULL,
+      IIF(
+        [Dim Categorie].[Famille Motif].CurrentMember IS [Dim Categorie].[Famille Motif].[All]
+        AND [Dim Categorie].[Nom Cat].CurrentMember IS [Dim Categorie].[Nom Cat].[All],
+        [Measures].[Taux Absenteisme Reel],
+        "—"
+      )
+    ),
+ FORMAT_STRING = "0.0%",
+ VISIBLE = 1; 
+ 
+/*nbr employe dans chaque culster*/
+CREATE MEMBER CURRENTCUBE.[Measures].[Nb Employes Actifs]
+ AS CoalesceEmpty(
+      Sum(
+        [Dim Employe].[Code Emp].[Code Emp].Members,
+        IIF(IsEmpty([Measures].[Taux Absenteisme Reel]), NULL, 1)
+      ),
+      0
+    ),
+ FORMAT_STRING = "#,##0",
+ VISIBLE = 1, DISPLAY_FOLDER = 'KPIs', ASSOCIATED_MEASURE_GROUP = 'Fait Absence';  
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Titre Carte Faible]
+ AS "PROFIL FAIBLE · "
+    + CStr(([Measures].[Nb Employes Actifs], [Dim Employe].[Cluster Label].&[Faible]))
+    + IIF(([Measures].[Nb Employes Actifs], [Dim Employe].[Cluster Label].&[Faible]) <= 1, " EMPLOYÉ", " EMPLOYÉS"),
+ VISIBLE = 1, DISPLAY_FOLDER = 'KPIs', ASSOCIATED_MEASURE_GROUP = 'Fait Absence';  
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Titre Carte Modere]
+ AS "PROFIL MODÉRÉ · "
+    + CStr(([Measures].[Nb Employes Actifs], [Dim Employe].[Cluster Label].&[Modéré]))
+    + IIF(([Measures].[Nb Employes Actifs], [Dim Employe].[Cluster Label].&[Modéré]) <= 1, " EMPLOYÉ", " EMPLOYÉS"),
+ VISIBLE = 1, DISPLAY_FOLDER = 'KPIs', ASSOCIATED_MEASURE_GROUP = 'Fait Absence';  
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Titre Carte Eleve]
+ AS "PROFIL ÉLEVÉ · "
+    + CStr(([Measures].[Nb Employes Actifs], [Dim Employe].[Cluster Label].&[Élevé]))
+    + IIF(([Measures].[Nb Employes Actifs], [Dim Employe].[Cluster Label].&[Élevé]) <= 1, " EMPLOYÉ", " EMPLOYÉS"),
+ VISIBLE = 1, DISPLAY_FOLDER = 'KPIs', ASSOCIATED_MEASURE_GROUP = 'Fait Absence';  
+
+/*nbr jours absence dans chaque culster*/
+-- 3. Ligne inférieure dynamique : "taux moyen · X jours"
+CREATE MEMBER CURRENTCUBE.[Measures].[Detail Carte Faible]
+ AS "taux moyen · "
+    + Format(CoalesceEmpty(([Measures].[Nb Jours Absence], [Dim Employe].[Cluster Label].&[Faible]), 0), "#,##0")
+    + " jours",
+ VISIBLE = 1, DISPLAY_FOLDER = 'KPIs', ASSOCIATED_MEASURE_GROUP = 'Fait Absence';  
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Detail Carte Modere]
+ AS "taux moyen · "
+    + Format(CoalesceEmpty(([Measures].[Nb Jours Absence], [Dim Employe].[Cluster Label].&[Modéré]), 0), "#,##0")
+    + " jours",
+ VISIBLE = 1, DISPLAY_FOLDER = 'KPIs', ASSOCIATED_MEASURE_GROUP = 'Fait Absence';  
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Detail Carte Eleve]
+ AS "taux moyen · "
+    + Format(CoalesceEmpty(([Measures].[Nb Jours Absence], [Dim Employe].[Cluster Label].&[Élevé]), 0), "#,##0")
+    + " jours",
+ VISIBLE = 1, DISPLAY_FOLDER = 'KPIs', ASSOCIATED_MEASURE_GROUP = 'Fait Absence';  
+/* Ecart du taux par rapport au taux global de l'entreprise */
+CREATE MEMBER CURRENTCUBE.[Measures].[Ecart Taux vs Global]
+ AS [Measures].[Taux Absenteisme Reel] -
+    ([Measures].[Taux Absenteisme Reel], Root([Dim Employe])),
+ FORMAT_STRING = "0.00%", VISIBLE = 1;  
+ 
+/* ---------- C. Comparaison M-1 (courbe de la page 1) ----------------- */
+/* Fonctionne quand le niveau Mois de la hiérarchie Calendrier est affiché. */
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Taux Absenteisme M-1]
+ AS IIF(
+      [Dim Temps].[Mois].CurrentMember IS [Dim Temps].[Mois].[All],
+      NULL,
+      ([Measures].[Taux Absenteisme Reel], [Dim Temps].[Mois].CurrentMember.PrevMember)
+    ),
+ FORMAT_STRING = "0.00%",
+ VISIBLE = 1, DISPLAY_FOLDER = 'Comparaison';  
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Cout Absence M-1]
+ AS ([Measures].[Cout Absence Estime], [Dim Temps].[Calendrier].CurrentMember.PrevMember),
+ FORMAT_STRING = "#,##0", VISIBLE = 1;  
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Variation Taux vs M-1]
+ AS IIF(IsEmpty([Measures].[Taux Absenteisme M-1]), NULL,
+        [Measures].[Taux Absenteisme Reel] - [Measures].[Taux Absenteisme M-1]),
+ FORMAT_STRING = "0.00%", VISIBLE = 1;  
+ 
+/* ---------- D. Seuils d'alerte (couleurs conditionnelles Power BI) --- */
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Couleur Seuil]
+ AS IIF([Measures].[Taux Absenteisme Reel] >= 0.028, "#D13438",
+    IIF([Measures].[Taux Absenteisme Reel] >= 0.025, "#E8793A", "#118DFF")),
+ VISIBLE = 1;  
+ 
+CREATE MEMBER CURRENTCUBE.[Measures].[Statut Seuil]
+ AS IIF([Measures].[Taux Absenteisme Reel] >= 0.028, "Alerte",
+    IIF([Measures].[Taux Absenteisme Reel] >= 0.025, "Vigilance", "Normal")),
+ VISIBLE = 1; 
+
+-------------------------------------------------------------------------------------------------------------------------
+
+Voici les 4 hiérarchies exactes définies dans tes dimensions SSAS, prêtes à être copiées dans ton rapport :Dim Temps — Hiérarchie Calendrier :
+Annee → Trimestre → Mois → Date Complete   Dim Employe — Hiérarchie Hierarchie_Geo :
+Pays → Region → Nom Ville → Nom Complet   Dim Employe — Hiérarchie Hierarchie_Organisation :
+Service → Nom Complet   Dim Categorie — Hiérarchie Hierarchie_Motif :
+Famille Motif → Nom Cat   
+
+
+-------------------------------------------------------------------------------------------------------------
+Voici un résumé clair et structuré des tables de l'entrepôt **`AbsenceDWH`** et du rôle de chacune de leurs colonnes, prêt à être intégré dans ta documentation ou présenté à une autre personne.
+
+### Tables de Faits (les mesures chiffrées)
+
+| Table | Rôle | Colonnes principales |
+| --- | --- | --- |
+| **`Fait_Absence`** | Stocke chaque demande d'absence (1 ligne par demande et par employé) et ses indicateurs chiffrés. | **`num_dem`** (N° de la demande, part de la clé primaire), **`id_emp_sk`**, **`id_cat_sk`**, **`id_date_sk`** (clés étrangères vers les dimensions), **`nb_jours_absence`** (durée en jours), **`nb_demandes`** (compteur de demandes), **`cout_absence_estime`** (coût financier estimé de l'absence).
+
+ |
+| **`Fait_Presence_Theorique`** | Donne la capacité ouvrée réelle (jours de travail théoriques) afin de calculer le taux d'absentéisme exact sans biais forfaitaire. | **`id_emp_sk`**, **`id_date_sk`** (clés étrangères composant la clé primaire), **`nb_jours_theoriques`** (vaut `1` pour chaque jour ouvré où `est_ouvre = 1`).
+
+ |
+
+---
+
+### Tables de Dimensions (le contexte d'analyse : *Qui, Quoi, Quand*)
+
+| Table | Rôle | Colonnes principales |
+| --- | --- | --- |
+| **`Dim_Employe`** | Décrit chaque collaborateur, sa localisation, son service et son profil de risque issu du clustering K-Means. | **`id_emp_sk`** (clé technique), **`code_emp`** (code métier unique), **`nom_complet`** (nom et prénom), **`service`** (département), **`nom_ville`**, **`region`**, **`pays`** (localisation géographique), **`anciennete`** (années d'ancienneté), **`Cluster`** (identifiant K-Means), **`cluster_label`** (libellé métier : *Faible*, *Modéré*, *Élevé*), **`cluster_ordre`** (ordre de tri des risques).
+
+ |
+| **`Dim_Categorie`** | Classifie les motifs d'absence pour analyser quelles familles pèsent le plus lourd. | **`id_cat_sk`** (clé technique), **`id_categorie`** (identifiant métier d'origine), **`nom_cat`** (libellé du motif), **`description`** (détail textuel), **`famille_motif`** (regroupement : *Santé*, *Congés & Repos*, *Autres & Prof.*).
+
+ |
+| **`Dim_Temps`** | Permet l'analyse calendaire, mensuelle, trimestrielle et saisonnière. | **`id_date_sk`** (clé technique), **`date_complete`** (date du jour), **`jour`**, **`mois`**, **`nom_mois`** (nom du mois en français), **`annee_mois`** (clé de tri chronologique ex. `202403`), **`trimestre`**, **`annee`**, **`est_ouvre`** (indicateur de jour ouvré : `1` = ouvré).
+
+ |
+
+*(Note : la table **`Employe_Cluster_KMeans`** existe également en complément dans `AbsenceDWH` comme table de staging/traçabilité pour stocker le résultat brut du clustering importé depuis le CSV avant sa jointure dans `Dim_Employe`.)*
+
+-----------------------------------------------------------------------------------------------------------------------
+Voici un résumé clair et structuré de la partie **Talend Open Studio (`PROJET_ABSENCEDB_2`)**, prêt à être intégré dans ta documentation ou présenté à quelqu'un qui découvre le projet.
+
+### Rôle de Talend dans l'architecture
+
+Talend joue le rôle de **pipeline ETL** (*Extract, Transform, Load*) : il extrait les données brutes de la base transactionnelle **`AbsenceDB`** ainsi que les résultats du clustering K-Means (**`Ref_Clusters_KMeans_final.csv`**), applique les transformations et jointures nécessaires, puis charge l'entrepôt en étoile **`AbsenceDWH`** dans un ordre strict afin de respecter les clés étrangères.
+
+---
+
+### Détail des Jobs (dans l'ordre d'exécution)
+
+| Ordre | Nom du Job | Source (Input) | Transformation (`tMap` / logique) | Cible (Output) |
+| --- | --- | --- | --- | --- |
+| **1** | **`job_dim_categorie`** | Table `Categorie` (`AbsenceDB`) | Mapping des attributs métier (`id_categorie`, `nom_cat`, `description`) et regroupement par famille de motif. | `Dim_Categorie` (`AbsenceDWH`) |
+| **2** | **`job_dim_temps`** | Génération de dates via variable de contexte (`dtDeb` / `dtDebCalendrier`) | Calcul des dates jour par jour (`TalendDate.addDate(...)`), extraction `jour`, `mois`, `trimestre`, `annee`, `est_ouvre`. *(Note : `nom_mois` et `annee_mois` sont des colonnes calculées directement en SQL, donc absentes du flux de sortie Talend.)* | `Dim_Temps` (`AbsenceDWH`) |
+| **3** | **`jLoad_Cluster_KMeans`** | Fichier `../../datamining/Ref_Clusters_KMeans_final.csv` | Lecture du résultat du clustering K-Means et normalisation des identifiants de cluster (`0`, `1`, `2`) par `code_emp`. | `Employe_Cluster_KMeans` (`AbsenceDWH`) |
+| **4** | **`job_dim_employe`** | `Employee` (jointe à `Ville` dans `AbsenceDB`) + `Employe_Cluster_KMeans` | Concaténation `nom_complet` et jointure (*lookup*) sur `code_emp` dans `tMap` pour associer à chaque employé son `Cluster`. | `Dim_Employe` (`AbsenceDWH`) |
+| **5** | **`job_fait_absence`** | `Detail_Absence` (flux principal) + `Demande_Absence` (`AbsenceDB`) | **3 *lookups* dans `tMap`** vers les dimensions de `AbsenceDWH` pour remplacer les codes métier par les clés techniques (`id_emp_sk`, `id_cat_sk`, `id_date_sk`) et transmettre les mesures (`num_dem`, `nb_jours_absence`, `nb_demandes`, `cout_absence_estime`). | `Fait_Absence` (`AbsenceDWH`) |
+| **6** | **`jLoad_Fait_Presence_Theorique`** | `Dim_Employe` × `Dim_Temps` (via SQL / procédure `usp_charger_presence_theorique`) | Génération de la capacité ouvrée réelle (`est_ouvre = 1`) sur la période couverte par les absences. | `Fait_Presence_Theorique` (`AbsenceDWH`)
+
+ |
+
+---
+
+### Points techniques clés à retenir
+
+* **Ordre impératif d'exécution** : les **dimensions** doivent toujours être chargées avant les **tables de faits**, sinon les contraintes de clés étrangères (`fk_fait_emp`, etc.) bloquent l'insertion. Pour recharger les dimensions à zéro, il faut d'abord vider les tables de faits (via `EXEC dbo.usp_vider_faits;`).
+
+
+* **Gestion des clés techniques (*Surrogate Keys*)** : dans les dimensions, les colonnes `id_*_sk` sont auto-incrémentées par SQL Server (`IDENTITY`) ; dans `Fait_Absence`, elles sont récupérées par *lookup* dans le `tMap` de `job_fait_absence`.
+
+
+* **Portabilité** : le chemin vers le fichier CSV dans `jLoad_Cluster_KMeans` a été corrigé en chemin relatif (`../../datamining/Ref_Clusters_KMeans_final.csv`) pour que le projet fonctionne sur n'importe quel poste.
